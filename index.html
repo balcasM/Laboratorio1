@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty TS Directory</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>🧪 Directorio Rick and Morty</h1>
+            <p class="subtitle">Laboratorio: Colecciones y Filtros en TypeScript</p>
+        </header>
+
+        <form id="search-form">
+            <input type="text" id="search-input" placeholder="Buscar personaje (ej. Rick, Morty, Summer)..." />
+
+            <select id="status-select">
+                <option value="">Todos los estados</option>
+                <option value="alive">Vivo 🟢</option>
+                <option value="dead">Muerto 🔴</option>
+                <option value="unknown">Desconocido ⚪</option>
+            </select>
+
+            <button type="submit">Buscar</button>
+        </form>
+
+        <p id="loading-message" class="loading hidden">Cargando dimensiones...</p>
+
+        <main id="characters-grid" class="grid-container"></main>
+
+        <p id="error-message" class="error hidden"></p>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
